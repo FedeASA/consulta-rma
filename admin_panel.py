@@ -505,8 +505,8 @@ if st.session_state.rol == "admin" or st.session_state.usuario == "edu":
             <div class="menu-dropdown">
                 <button class="menu-boton">🚀 Páginas... ▾</button>
                 <div class="menu-contenido">
-                    <a href="https://formulariorma.streamlit.app/" target="_blank">Formulario ↗</a>
-                    <a href="https://rma-altavista.streamlit.app/" target="_blank">Consulta ↗</a>
+                    <a href="https://rma.altavistasa.com.ar/formulario" target="_blank">Formulario ↗</a>
+                    <a href="https://rma.altavistasa.com.ar/consulta" target="_blank">Consulta ↗</a>
                     <a href="https://share.streamlit.io/" target="_blank">Streamlit Base ↗</a>
                 </div>
             </div>
@@ -694,7 +694,7 @@ def notificar_recibido(fila, fecha_recibido):
             f"Serial: {serial_num}\n"
             f"Fecha de recepción: {fecha_txt}\n\n"
             f"Nuestro equipo técnico lo va a revisar y le notificaremos por este canal cuando tengamos novedades.\n\n"
-            f"Puede ver el estado de su caso en https://rma-altavista.streamlit.app/?rma={rma_id}\n\n"
+            f"Puede ver el estado de su caso en https://rma.altavistasa.com.ar/consulta\n\n"
             f"Servicio Técnico: 3433002458\n"
             f"Ventas: 3434469399\n"
             f"Email: federico@altavistasa.com.ar"
@@ -735,7 +735,7 @@ def notificar_recibido(fila, fecha_recibido):
             f"Fecha de recepción: {fecha_txt}\n\n"
             f"--------------------------------------------------\n\n"
             f"Nuestro equipo técnico lo va a revisar y le notificaremos por este canal cuando tengamos novedades.\n\n"
-            f"Puede ver el estado de su caso en https://rma-altavista.streamlit.app/?rma={rma_id}\n\n"
+            f"Puede ver el estado de su caso en https://rma.altavistasa.com.ar/consulta\n\n"
             f"Recuerde que nos puede contactar en:\n"
             f"WhatsApp: 3433002458\n"
             f"Email: federico@altavistasa.com.ar"
@@ -877,7 +877,7 @@ def tabla_1():
                                     f"Serial: {serial_num}\n"
                                     f"Falla: {falla_desc}\n"
                                     f"Fecha Compra: {fecha_compra_str}\n\n"
-                                    f"Puede ver el estado de su caso en https://rma-altavista.streamlit.app/?rma={rma_id}\n\n"
+                                    f"Puede ver el estado de su caso en https://rma.altavistasa.com.ar/consulta\n\n"
                                     f"Cuando tengamos novedades le notificaremos por este canal.\n\n"
                                     f"Servicio T\u00e9cnico: 3433002458\n"
                                     f"Ventas: 3434469399\n"
@@ -922,7 +922,7 @@ def tabla_1():
                                     f"Fecha Compra: {fecha_compra_str}\n"
                                     f"Estado del caso: {estado_rma}\n\n"
                                     f"--------------------------------------------------\n\n"
-                                    f"Puede ver el estado de su caso en https://rma-altavista.streamlit.app/?rma={rma_id}\n\n"
+                                    f"Puede ver el estado de su caso en https://rma.altavistasa.com.ar/consulta\n\n"
                                     f"Cuando tengamos novedades le notificaremos por este canal.\n\n"
                                     f"Recuerde que nos puede contactar en:\n"
                                     f"WhatsApp: 3433002458\n"
