@@ -11,7 +11,7 @@ Contingencia (volver a habilitar el formulario viejo):
 import streamlit as st
 
 URL_FORMULARIO_NUEVO = "https://rma.altavistasa.com.ar"
-URL_CONSULTA_CASOS_ANTERIORES = "https://rma-altavista.streamlit.app/"
+URL_CONSULTA = "https://rma.altavistasa.com.ar/consulta"
 
 st.set_page_config(page_title="Formulario RMA - ALTAVISTA SA", layout="centered")
 
@@ -62,8 +62,8 @@ with st.container(key="btn_nuevo"):
     st.link_button("👉 Ir al nuevo formulario de RMA", URL_FORMULARIO_NUEVO, use_container_width=True)
 
 st.markdown(
-    f"<div class='nota-chica'>¿Ya tenía un caso cargado antes de este cambio? "
-    f"Puede seguir consultando su estado <a href='{URL_CONSULTA_CASOS_ANTERIORES}' target='_blank'>acá</a>.</div>",
+    f"<div class='nota-chica'>¿Quiere ver el estado de un caso? "
+    f"Consulte casos anteriores y nuevos en <a href='{URL_CONSULTA}' target='_blank'>rma.altavistasa.com.ar/consulta</a>.</div>",
     unsafe_allow_html=True
 )
 
