@@ -10,7 +10,7 @@ Contingencia (volver a habilitar el formulario viejo):
 """
 import streamlit as st
 
-URL_FORMULARIO_NUEVO = "https://rma.altavistasa.com.ar/formulario"
+URL_FORMULARIO_NUEVO = "https://rma.altavistasa.com.ar/reclamo"
 URL_CONSULTA = "https://rma.altavistasa.com.ar/consulta"
 
 st.set_page_config(page_title="Formulario RMA - ALTAVISTA SA", layout="centered")
@@ -51,7 +51,7 @@ st.markdown(
     <div class="aviso-caja">
         <div class="titulo-aviso">📢 Nuestro formulario de RMA cambió de dirección</div>
         Para cargar una nueva solicitud de RMA o devolución, ingrese al nuevo formulario en<br>
-        <span class="aviso-url">rma.altavistasa.com.ar/formulario</span>
+        <span class="aviso-url">rma.altavistasa.com.ar/reclamo</span>
     </div>
     """,
     unsafe_allow_html=True

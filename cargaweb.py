@@ -15,7 +15,7 @@ import html
 import streamlit as st
 
 URL_CONSULTA_NUEVA = "https://rma.altavistasa.com.ar/consulta"
-URL_FORMULARIO_NUEVO = "https://rma.altavistasa.com.ar/formulario"
+URL_FORMULARIO_NUEVO = "https://rma.altavistasa.com.ar/reclamo"
 
 st.set_page_config(page_title="RMA ALTAVISTA SA", layout="centered")
 
@@ -75,7 +75,7 @@ with st.container(key="btn_nuevo"):
 
 st.markdown(
     f"<div class='nota-chica'>¿Necesita cargar una nueva solicitud de RMA o devolución? "
-    f"Hágalo en <a href='{URL_FORMULARIO_NUEVO}' target='_blank'>rma.altavistasa.com.ar/formulario</a>.</div>",
+    f"Hágalo en <a href='{URL_FORMULARIO_NUEVO}' target='_blank'>rma.altavistasa.com.ar/reclamo</a>.</div>",
     unsafe_allow_html=True
 )
 

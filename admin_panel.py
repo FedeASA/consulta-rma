@@ -505,7 +505,7 @@ if st.session_state.rol == "admin" or st.session_state.usuario == "edu":
             <div class="menu-dropdown">
                 <button class="menu-boton">🚀 Páginas... ▾</button>
                 <div class="menu-contenido">
-                    <a href="https://rma.altavistasa.com.ar/formulario" target="_blank">Formulario ↗</a>
+                    <a href="https://rma.altavistasa.com.ar/reclamo" target="_blank">Formulario ↗</a>
                     <a href="https://rma.altavistasa.com.ar/consulta" target="_blank">Consulta ↗</a>
                     <a href="https://share.streamlit.io/" target="_blank">Streamlit Base ↗</a>
                 </div>
